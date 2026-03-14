@@ -1,0 +1,12 @@
+# Lab guide (do not publish)
+guide.txt
+
+# Node.js
+node_modules/
+
+# Compiled JavaScript output (generated from TypeScript)
+*.js
+
+# Logs
+*.log
+npm-debug.log*
